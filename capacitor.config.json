@@ -1,0 +1,8 @@
+{
+  "appId": "id.motiondarkness.app",
+  "appName": "MotionDarkness",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
